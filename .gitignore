@@ -1,0 +1,21 @@
+# Data
+Data/
+*.csv
+
+# CatBoost artifacts
+catboost_info/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# IDE / Tools
+.claude/
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
