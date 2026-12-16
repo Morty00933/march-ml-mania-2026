@@ -2,7 +2,10 @@
 
 Предсказание результатов турнира NCAA для [соревнования на Kaggle](https://www.kaggle.com/competitions/march-machine-learning-mania-2026) (призовой фонд $50 000).
 
-**Public Leaderboard Brier Score: 0.11967**
+**Серебряная медаль Kaggle · 60-е место из 3 462 команд (топ-1,73%)**  
+[Сертификат участника](https://morty00933.github.io/Morty00933/kaggle-march-mania-2026.png) · [Портфолио](https://morty00933.github.io/Morty00933/?role=data#projects)
+
+Итоговое место указано по сертификату. В разделе результатов приведена метрика публичной таблицы соревнования.
 
 ## Подход
 
@@ -53,7 +56,7 @@ pip install -r requirements.txt
 
 ## Результаты
 
-- **Public LB Brier Score: 0.11967**
+- Brier Score в публичной таблице — **0,11967**
 - 132 133 предсказания (мужской + женский турнир, Stage 2)
 
 ## Стек
